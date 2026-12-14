@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:6366F1,100:06B6D4&height=230&section=header&text=Hi%2C%20I'm%20Madhan&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=CSE%20Student%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Backend%20%26%20AI%2FML%20Explorer&descSize=18&descAlignY=60" width="100%" alt="header" />
+<img src="./header.svg" width="100%" alt="Hi, I'm Madhan" />
 
 <a href="https://github.com/Madhan07-01">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=720&height=50&lines=Building+real-world+products+with+code%2C+data%2C+AI+%26+automation;Full-Stack+%E2%9E%9C+Backend+%E2%9E%9C+System+Design;FinTech+%E2%80%A2+ERP+%E2%80%A2+Education+%E2%80%A2+Productivity;From+writing+code+%E2%86%92+to+engineering+systems" alt="Typing SVG" />
@@ -206,6 +206,6 @@ mindset:     Hackathon enthusiast & problem solver
 
 **`Build` • `Learn` • `Break` • `Improve` • `Repeat` 🚀**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:8B5CF6&height=120&section=footer" width="100%" alt="footer" />
+<img src="./footer.svg" width="100%" alt="footer" />
 
 </div>
